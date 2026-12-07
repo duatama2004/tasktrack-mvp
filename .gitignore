@@ -1,0 +1,27 @@
+# Rust
+target/
+**/*.rs.bak
+Cargo.lock
+
+# Android
+*.apk
+*.aab
+*.so
+app/build/
+.gradle/
+local.properties
+.idea/
+*.iml
+*.keystore
+*.jks
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary
+*.tmp
+*.temp

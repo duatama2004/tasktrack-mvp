@@ -1,0 +1,19 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/core",
+    "crates/android",
+]
+default-members = ["crates/core"]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["TaskTrack Team"]
+description = "TaskTrack MVP: offline task tracking, scheduling, assignment & attendance with local AI for Android (Rust)"

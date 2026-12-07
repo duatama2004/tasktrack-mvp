@@ -1,0 +1,9 @@
+<resources>
+    <string-array name="jobdesk_statuses">
+        <item>Todo</item>
+        <item>InProgress</item>
+        <item>Review</item>
+        <item>Done</item>
+        <item>Cancelled</item>
+    </string-array>
+</resources>
